@@ -123,7 +123,7 @@ async function loadTeam() {
     if (!teamGrid) return;
 
     try {
-        const response = await fetch(`${EDITION_DATA_PATH}/organizacijskiTim.json`);
+        const response = await fetch(`${EDITION_DATA_PATH}/organizacijskiTim.json`, { cache: 'no-store' });
         const team = await response.json();
 
         if (team && team.length > 0) {
@@ -151,7 +151,6 @@ async function loadTeam() {
                     </div>
                     <div class="team-contact">
                         ${member.email ? `<a href="mailto:${member.email}">${member.email}</a>` : ''}
-                        ${member.tel ? `<a href="tel:${member.tel.replace(/\s/g, '')}">${member.tel}</a>` : ''}
                     </div>
                 `;
 

@@ -6,7 +6,6 @@
     "funkcijaEng": "Main organiser",
     "funkcija2Eng": "FR responsible",
     "email": "jelena.penava@best.hr",
-    "tel": "+385 92 131 8600",
     "imgUrl": "./img/people/orgs/2023/jp.jpg",
     "kontakt": true
   },
@@ -17,7 +16,6 @@
     "funkcijaEng": "Participants responsible",
     "funkcija2Eng": null,
     "email": "katarina.gacina@best.hr",
-    "tel": "+385 95 539 0381",
     "imgUrl": "./img/people/orgs/2023/kg.jpg",
     "kontakt": true
   },
@@ -28,7 +26,6 @@
     "funkcijaEng": "Logistics responsible",
     "funkcija2Eng": null,
     "email": null,
-    "tel": null,
     "imgUrl": "./img/people/orgs/2023/esr.jpg",
     "kontakt": false
   },
@@ -39,7 +36,6 @@
     "funkcijaEng": "Responsible for lecturers",
     "funkcija2Eng": null,
     "email": "gabrijela.perkovic@best.hr",
-    "tel": null,
     "imgUrl": "./img/people/orgs/2023/gp.jpg",
     "kontakt": false
   },
@@ -50,7 +46,6 @@
     "funkcijaEng": "Design responsible",
     "funkcija2Eng": null,
     "email": null,
-    "tel": null,
     "imgUrl": "./img/people/orgs/2023/ep.jpg",
     "kontakt": false
   },
@@ -61,7 +56,6 @@
     "funkcijaEng": "Public relations responsible",
     "funkcija2Eng": null,
     "email": "ivan.kovacic@best.hr",
-    "tel": null,
     "imgUrl": "./img/people/orgs/2023/ik.jpg",
     "kontakt": false
   }

@@ -6,7 +6,6 @@
     "funkcijaEng": "Main organiser",
     "funkcija2Eng": "FR responsible",
     "email": "hana.hodak@best.hr",
-    "tel": "+385 97 606 4493",
     "imgUrl": "./img/people/orgs/2025/hana_h.jpeg",
     "kontakt": true
   },
@@ -17,7 +16,6 @@
     "funkcijaEng": "Participants responsible",
     "funkcija2Eng": null,
     "email": null,
-    "tel": null,
     "imgUrl": "./img/people/orgs/2025/nikola_t.jpeg",
     "kontakt": false
   },
@@ -28,7 +26,6 @@
     "funkcijaEng": "Logistics responsible",
     "funkcija2Eng": null,
     "email": null,
-    "tel": null,
     "imgUrl": "./img/people/orgs/2025/sasha_l.jpeg",
     "kontakt": false
   },
@@ -39,7 +36,6 @@
     "funkcijaEng": "Responsible for lecturers",
     "funkcija2Eng": null,
     "email": "gabrijela.perkovic@best.hr",
-    "tel": null,
     "imgUrl": "./img/people/orgs/2025/gabrijela.jpeg",
     "kontakt": false
   },
@@ -50,7 +46,6 @@
     "funkcijaEng": "Public relations responsible",
     "funkcija2Eng": null,
     "email": "ivan.kovacic@best.hr",
-    "tel": null,
     "imgUrl": "./img/people/orgs/2025/dora_s.jpeg",
     "kontakt": false
   }
