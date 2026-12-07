@@ -1,0 +1,31 @@
+{
+  "godisnjiPartneri": [
+    {
+      "naziv": "Kriptomat",
+      "imgUrl": "img/partners/2026/kriptomat.svg",
+      "scale": 1
+    }
+  ],
+  "partneriProjekta": [
+    {
+      "naziv": "UBIK",
+      "imgUrl": "img/partners/2026/ubik.png",
+      "scale": 0.75
+    },
+    {
+      "naziv": "Ithaca (Astar)",
+      "imgUrl": "img/partners/2026/astar.png",
+      "scale": 0.75
+    },
+    {
+      "naziv": "Dukat",
+      "imgUrl": "img/partners/2026/dukat.png",
+      "scale": 0.75
+    },
+    {
+      "naziv": "Crumbs",
+      "imgUrl": "img/partners/2026/crumbs.png",
+      "scale": 0.75
+    }
+  ]
+}

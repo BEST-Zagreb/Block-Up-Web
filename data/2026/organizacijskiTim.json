@@ -1,0 +1,79 @@
+[
+  {
+    "ime": "Duje Roko Kalaš",
+    "funkcija": "Glavni organizator",
+    "funkcija2": null,
+    "funkcijaEng": "Main organiser",
+    "funkcija2Eng": null,
+    "email": "duje.kalas@best.hr",
+    "tel": "+385 99 512 2540",
+    "imgUrl": "",
+    "kontakt": true
+  },
+  {
+    "ime": "Vanda Žauhar-Henezi",
+    "funkcija": "Odgovorna za logistiku",
+    "funkcija2": null,
+    "funkcijaEng": "Logistics responsible",
+    "funkcija2Eng": null,
+    "email": "vanda.zauhar-henezi@best.hr",
+    "tel": "+385 95 549 9669",
+    "imgUrl": "",
+    "kontakt": true
+  },
+  {
+    "ime": "Gracia Hlobik",
+    "funkcija": "Odgovorna za odnose s tvrtkama",
+    "funkcija2": null,
+    "funkcijaEng": "Corporate relations",
+    "funkcija2Eng": null,
+    "email": "gracia.hlobik@best.hr",
+    "tel": "+385 95 844 8234",
+    "imgUrl": "",
+    "kontakt": true
+  },
+  {
+    "ime": "Lorena Logožar",
+    "funkcija": "Akademik",
+    "funkcija2": null,
+    "funkcijaEng": "Academic responsible",
+    "funkcija2Eng": null,
+    "email": "lorena.logozar@best.hr",
+    "tel": "+385 91 725 4381",
+    "imgUrl": "",
+    "kontakt": true
+  },
+  {
+    "ime": "Teo Đapić",
+    "funkcija": "Odgovoran za sudionike",
+    "funkcija2": null,
+    "funkcijaEng": "Participants responsible",
+    "funkcija2Eng": null,
+    "email": "teo.dapic@best.hr",
+    "tel": "+385 91 601 1925",
+    "imgUrl": "",
+    "kontakt": true
+  },
+  {
+    "ime": "Vanja Šimaga",
+    "funkcija": "Odnosi s javnošću",
+    "funkcija2": null,
+    "funkcijaEng": "Public relations",
+    "funkcija2Eng": null,
+    "email": "vanja.simaga@best.hr",
+    "tel": "+385 91 618 8889",
+    "imgUrl": "",
+    "kontakt": true
+  },
+  {
+    "ime": "Tamara Gašparić",
+    "funkcija": "Odgovorna za dizajn",
+    "funkcija2": null,
+    "funkcijaEng": "Design responsible",
+    "funkcija2Eng": null,
+    "email": "tamara.gasparic@best.hr",
+    "tel": "+385 99 886 1142",
+    "imgUrl": "",
+    "kontakt": true
+  }
+]

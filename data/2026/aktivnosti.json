@@ -1,0 +1,103 @@
+[
+  {
+    "datum": "16.12.2026.",
+    "dan": "Srijeda",
+    "lokacija": "Bird Inkubator",
+    "vrijeme": "16:00 - 17:00",
+    "tema": "Svečano otvorenje",
+    "tvrtka": "",
+    "predavaci": []
+  },
+  {
+    "datum": "16.12.2026.",
+    "dan": "Srijeda",
+    "lokacija": "Bird Inkubator",
+    "vrijeme": "17:00 - 18:30",
+    "tema": "Introduction to Bitcoin and Ethereum",
+    "tvrtka": "",
+    "predavaci": [
+      {
+        "ime": "Matija Piškorec",
+        "imgUrl": ""
+      }
+    ]
+  },
+  {
+    "datum": "16.12.2026.",
+    "dan": "Srijeda",
+    "lokacija": "Bird Inkubator",
+    "vrijeme": "18:30 - 18:45",
+    "tema": "Pauza",
+    "tvrtka": "",
+    "predavaci": []
+  },
+  {
+    "datum": "16.12.2026.",
+    "dan": "Srijeda",
+    "lokacija": "Bird Inkubator",
+    "vrijeme": "18:45 - 19:45",
+    "tema": "Autonomous agents in distributed ledger technologies",
+    "tvrtka": "",
+    "predavaci": [
+      {
+        "ime": "Matija Piškorec",
+        "imgUrl": ""
+      }
+    ]
+  },
+  {
+    "datum": "17.12.2026.",
+    "dan": "Četvrtak",
+    "lokacija": "Bird Inkubator",
+    "vrijeme": "17:30 - 19:00",
+    "tema": "Inscription Technology and AI in Blockchain",
+    "tvrtka": "",
+    "predavaci": [
+      {
+        "ime": "Damir Firšt",
+        "imgUrl": ""
+      }
+    ]
+  },
+  {
+    "datum": "18.12.2026.",
+    "dan": "Petak",
+    "lokacija": "FSB · dvorana J.A.104",
+    "vrijeme": "17:00 - 18:00",
+    "tema": "Crypto Protocols & AI Agents",
+    "tvrtka": "",
+    "predavaci": [
+      {
+        "ime": "Boris Agatić",
+        "imgUrl": ""
+      }
+    ]
+  },
+  {
+    "datum": "18.12.2026.",
+    "dan": "Petak",
+    "lokacija": "FSB · dvorana J.A.104",
+    "vrijeme": "18:00 - 18:15",
+    "tema": "Pauza",
+    "tvrtka": "",
+    "predavaci": []
+  },
+  {
+    "datum": "18.12.2026.",
+    "dan": "Petak",
+    "lokacija": "FSB · dvorana J.A.104",
+    "vrijeme": "18:15 - 19:45",
+    "tema": "Panel",
+    "tvrtka": "",
+    "predavaci": []
+  },
+  {
+    "datum": "18.12.2026.",
+    "dan": "Petak",
+    "lokacija": "FSB · dvorana J.A.104",
+    "vrijeme": "19:45 - 20:15",
+    "tema": "Svečano zatvaranje",
+    "tvrtka": "",
+    "predavaci": []
+  }
+]

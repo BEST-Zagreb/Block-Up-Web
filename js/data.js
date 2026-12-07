@@ -1,4 +1,7 @@
-// Data Loading from Real JSON Files
+// Current edition data
+const EDITION_DATA_PATH = 'data/2026';
+// Enable when the team photos are available.
+const SHOW_TEAM_PHOTOS = false;
 document.addEventListener('DOMContentLoaded', () => {
     loadSchedule();
     loadPartners();
@@ -12,8 +15,10 @@ async function loadSchedule() {
     if (!container) return;
 
     try {
-        const response = await fetch('../data/2025_2/aktivnosti.json');
+        const response = await fetch(`${EDITION_DATA_PATH}/aktivnosti.json`);
+        if (!response.ok) throw new Error(`Schedule request failed: ${response.status}`);
         const activities = await response.json();
+        container.replaceChildren();
 
         if (activities && activities.length > 0) {
             // Group activities by date
@@ -33,7 +38,13 @@ async function loadSchedule() {
                 // Day header
                 const dayHeader = document.createElement('div');
                 dayHeader.className = 'timeline-day-header';
-                dayHeader.innerHTML = `<h3>${date}</h3>`;
+                const firstActivity = groupedActivities[date][0];
+                const heading = document.createElement('h3');
+                heading.textContent = `${firstActivity.dan}, ${date}`;
+                const location = document.createElement('p');
+                location.className = 'timeline-location';
+                location.textContent = firstActivity.lokacija;
+                dayHeader.append(heading, location);
                 dayDiv.appendChild(dayHeader);
 
                 // Activities for this day
@@ -67,59 +78,21 @@ async function loadSchedule() {
     }
 }
 
-// Load Partners
+// Load only the current edition's annual and project partners.
 async function loadPartners() {
-    const partnersGrid = document.getElementById('partnersGrid');
-    const mediaPartners = document.getElementById('mediaPartners');
-    const annualPartners = document.getElementById('annualPartners');
-
     try {
-        // Load project partners
-        const projectResponse = await fetch('../data/2025_2/partneri.json');
-        const projectPartners = await projectResponse.json();
-
-        if (partnersGrid) {
-            // Clear existing content
-            partnersGrid.innerHTML = '';
-
-            // Process different partner categories in order of importance
-            const categories = [
-                { key: 'platina1', tier: 'platina1' },
-                { key: 'platina2', tier: 'platina2' },
-                { key: 'regular', tier: 'regular' },
-                { key: 'prostor', tier: 'prostor' }
-            ];
-
-            categories.forEach(({ key, tier }) => {
-                if (projectPartners[key] && projectPartners[key].length > 0) {
-                    projectPartners[key].forEach(partner => {
-                        const card = createPartnerCard(partner, tier);
-                        partnersGrid.appendChild(card);
-                    });
-                }
-            });
-        }
-
-        // Load media partners
-        if (mediaPartners && projectPartners.medijskiPokrovitelji && projectPartners.medijskiPokrovitelji.length > 0) {
-            mediaPartners.innerHTML = '';
-            projectPartners.medijskiPokrovitelji.forEach(partner => {
-                const card = createPartnerCard(partner, 'media');
-                mediaPartners.appendChild(card);
-            });
-        }
-
-        // Load annual partners
-        const annualResponse = await fetch('../data/godisnjiPartneri.json');
-        const annualPartnersList = await annualResponse.json();
-
-        if (annualPartners && annualPartnersList && annualPartnersList.length > 0) {
-            annualPartners.innerHTML = '';
-            annualPartnersList.forEach(partner => {
-                const card = createPartnerCard(partner, 'annual');
-                annualPartners.appendChild(card);
-            });
-        }
+        const response = await fetch(`${EDITION_DATA_PATH}/partneri.json`);
+        if (!response.ok) throw new Error(`Partners request failed: ${response.status}`);
+        const partners = await response.json();
+        const groups = [
+            ['annualPartners', partners.godisnjiPartneri, 'annual'],
+            ['partnersGrid', partners.partneriProjekta, 'project']
+        ];
+        groups.forEach(([id, list, tier]) => {
+            const container = document.getElementById(id);
+            if (!container) return;
+            container.replaceChildren(...(list || []).map(partner => createPartnerCard(partner, tier)));
+        });
     } catch (error) {
         console.error('Error loading partners:', error);
     }
@@ -127,44 +100,20 @@ async function loadPartners() {
 
 function createPartnerCard(partner, tier) {
     const card = document.createElement('div');
-    card.className = `partner-card partner-${tier} ${partner.dark ? 'partner-dark':''}`;
-    
-    if (partner.linkUrl) {
-        const link = document.createElement('a');
-        link.href = partner.linkUrl;
-        link.target = '_blank';
-        link.rel = 'noopener noreferrer';
-        link.className = 'partner-link';
-
-        if (partner.imgUrl) {
-            const img = document.createElement('img');
-            img.src = partner.imgUrl.startsWith('./') ? partner.imgUrl.substring(1) : partner.imgUrl;
-            img.alt = partner.naziv;
-            img.className = 'partner-logo';
-            if (partner.scale) {
-                img.style.transform = `scale(${partner.scale})`;
-            }
-            link.appendChild(img);
-        } else {
-            link.innerHTML = `<h4>${partner.naziv}</h4>`;
-        }
-
-        card.appendChild(link);
-    } else {
-        if (partner.imgUrl) {
-            const img = document.createElement('img');
-            img.src = partner.imgUrl.startsWith('./') ? partner.imgUrl.substring(1) : partner.imgUrl;
-            img.alt = partner.naziv;
-            img.className = 'partner-logo';
-            if (partner.scale) {
-                img.style.transform = `scale(${partner.scale})`;
-            }
-            card.appendChild(img);
-        } else {
-            card.innerHTML = `<h4>${partner.naziv}</h4>`;
-        }
-    }
-
+    card.className = `partner-card partner-${tier}`;
+    const content = document.createElement('div');
+    content.className = 'partner-content';
+    const image = document.createElement('img');
+    image.src = partner.imgUrl;
+    image.alt = partner.naziv;
+    image.className = 'partner-logo';
+    image.loading = 'lazy';
+    image.style.setProperty('--partner-scale', partner.scale ?? 1);
+    const brand = document.createElement('span');
+    brand.className = 'partner-brand';
+    brand.appendChild(image);
+    content.appendChild(brand);
+    card.appendChild(content);
     return card;
 }
 
@@ -174,7 +123,7 @@ async function loadTeam() {
     if (!teamGrid) return;
 
     try {
-        const response = await fetch('../data/2025_2/organizacijskiTim.json');
+        const response = await fetch(`${EDITION_DATA_PATH}/organizacijskiTim.json`);
         const team = await response.json();
 
         if (team && team.length > 0) {
@@ -185,10 +134,11 @@ async function loadTeam() {
 
                 // Use actual image if available, otherwise use initials
                 const hasImage = member.imgUrl && member.imgUrl !== '';
-                const initials = member.ime.split(' ').map(n => n[0]).join('');
+                const initials = member.ime.split(/[\s-]+/).filter(Boolean).map(n => n[0]).slice(0, 3).join('');
+                card.classList.toggle('team-card-without-photo', !hasImage);
 
                 card.innerHTML = `
-                    <div class="team-avatar">
+                    <div class="team-avatar" ${SHOW_TEAM_PHOTOS ? '' : 'hidden'}>
                         ${hasImage
                             ? `<img src="${member.imgUrl.startsWith('./') ? member.imgUrl.substring(1) : member.imgUrl}" alt="${member.ime}" class="team-img">`
                             : `<div class="team-placeholder">${initials}</div>`
@@ -201,7 +151,7 @@ async function loadTeam() {
                     </div>
                     <div class="team-contact">
                         ${member.email ? `<a href="mailto:${member.email}">${member.email}</a>` : ''}
-                        ${member.tel ? `<a href="tel:${member.tel}">${member.tel}</a>` : ''}
+                        ${member.tel ? `<a href="tel:${member.tel.replace(/\s/g, '')}">${member.tel}</a>` : ''}
                     </div>
                 `;
 
@@ -219,7 +169,7 @@ async function loadFAQ() {
     if (!faqContainer) return;
 
     try {
-        const response = await fetch('../data/faqs.json');
+        const response = await fetch('data/faqs.json');
         const faqs = await response.json();
 
         if (faqs && faqs.length > 0) {

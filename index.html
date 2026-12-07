@@ -3,41 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Block Up 2025 - Projekt BEST Zagreb o blockchain tehnologijama">
-    <title>Block Up 2025 | BEST Zagreb</title>
+    <meta name="description" content="Block Up 2026 - Projekt BEST Zagreb o blockchain tehnologijama">
+    <title>Block Up 2026 | BEST Zagreb</title>
 
     <link rel="icon" href="bu_maskota.ico">
     <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
-    <!-- Floating Cubes Background for Hero -->
-    <div class="floating-cubes" id="floating-cubes"></div>
-
     <!-- Navigation -->
     <nav class="navbar">
         <div class="container">
             <div></div> <!-- za lijevo poravnanje menija-->
-            <button class="nav-toggle" aria-label="Menu">
+            <button class="nav-toggle" aria-label="Izbornik" aria-expanded="false" aria-controls="nav-links">
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
-            <div class="nav-links">
+            <div class="nav-links" id="nav-links">
                 <a href="#hero">Početak</a>
                 <a href="#schedule">Raspored</a>
                 <a href="#about">O projektu</a>
                 <a href="#partners">Partneri</a>
                 <a href="#team">Tim</a>
                 <a href="#faq">FAQ</a>
-                <!--
-                <a href="#" class="btn-nav">Prijavi se</a>
-                -->
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSf5lxHDysZvp5qeloG5xPkb-deURkYJppoX10wGGvUsMN0IXQ/viewform" class="btn-nav" target="_blank" rel="noopener noreferrer">PRIJAVI SE !</a>
             </div>
         </div>
     </nav>
 
     <!-- Hero Section - Compact Redesign -->
     <section id="hero" class="hero">
+        <div class="floating-cubes" id="floating-cubes" aria-hidden="true"></div>
         <div class="container">
             <div class="hero-wrapper">
                 <div class="hero-main">
@@ -58,9 +54,8 @@
                                     <line x1="8" y1="2" x2="8" y2="6"/>
                                     <line x1="3" y1="10" x2="21" y2="10"/>
                                 </svg>
-                                <span>16. - 18. prosinca 2025.</span>
-                                <span class="date-divider">•</span>
-                                <span>FER, Zagreb</span>
+                                <span>16. - 18. prosinca 2026. • BIRD inkubator &amp; FSB</span>
+
                             </div>
                              <!-- Countdown Bar -->
                         <!-- <div class="event-togo">
@@ -76,18 +71,19 @@
                             Trodnevna predavanja o blockchain tehnologijama s vodećim stručnjacima, praktičnim radionicama i networking prilikama.
                         </p>
 
-                        <!-- <a href="https://forms.gle/YBWf2DrXrsq28rjQ8">
-                            <button class="btn-signup">
-                                <span>Prijavi se!</span>
-                                <div class="btn-glow"></div>
-                            </button>
-                        </a> -->
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSf5lxHDysZvp5qeloG5xPkb-deURkYJppoX10wGGvUsMN0IXQ/viewform" class="btn-signup" target="_blank" rel="noopener noreferrer">
+                            <span>PRIJAVI SE !</span>
+                            <span class="btn-glow" aria-hidden="true"></span>
+                        </a>
 
                        
                     </div>
 
                     <div class="hero-mascot">
-                        <img src="img/MaskotaBU_manja.svg" alt="Block Up Mascot">
+                        <img src="img/MaskotaBU-800.webp"
+                             srcset="img/MaskotaBU-400.webp 400w, img/MaskotaBU-800.webp 800w"
+                             sizes="(max-width: 768px) 250px, 350px"
+                             width="530" height="796" decoding="async" alt="Block Up Mascot">
                     </div>
                 </div>
             </div>
@@ -189,7 +185,7 @@
     <section id="schedule" class="schedule">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Raspored aktivnosti Blockup 3.0</h2>
+                <h2 class="section-title">Raspored aktivnosti BlockUp 2026.</h2>
                 <p class="section-description">Tri dana predavanja, radionica i networking prilika</p>
             </div>
 
@@ -206,8 +202,8 @@
                     </div>
                     <div class="info-content">
                         <h3>Vrijeme</h3>
-                        <p>16. - 18. prosinca 2025.</p>
-                        <p class="text-muted">Utorak - Četvrtak</p>
+                        <p>16. - 18.12.2026.</p>
+                        <p class="text-muted">Srijeda - Petak</p>
                     </div>
                 </div>
 
@@ -219,8 +215,9 @@
                         </svg>
                     </div>
                     <div class="info-content">
-                        <h3>Lokacija</h3>
-                        <p>FER, Unska 3</p>
+                        <h3>Lokacije</h3>
+                        <p>Bird Inkubator · srijeda i četvrtak</p>
+                        <p>FSB · petak · dvorana J.A.104</p>
                         <p class="text-muted">Zagreb, Hrvatska</p>
                     </div>
                 </div>
@@ -238,14 +235,8 @@
                     <div class="info-content">
                         <h3>Kako se prijaviti?</h3>
 
-                        <p>
-                            Prijave su završene!
-                        </p>
-                        
-                        <!-- <p>Ispuni online formu</p>
-                        <a href="#hero" class="btn btn-sm btn-primary">Prijavi se odmah</a>
-                        
-                        <p>Prijave za najnovije izdanje otvaraju se par tjedana prije početka u prosincu. Stay tuned!</p> -->
+                        <p>Ispuni online obrazac za prijavu.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSf5lxHDysZvp5qeloG5xPkb-deURkYJppoX10wGGvUsMN0IXQ/viewform" class="btn-nav registration-button" target="_blank" rel="noopener noreferrer">PRIJAVI SE !</a>
                     </div>
                 </div>
             </div>
@@ -255,9 +246,9 @@
                 <!-- Dynamically loaded -->
             </div>
             <div style="text-align: center; margin-top: 16px;">
-                <a href="data/2025_2/raspored_bu%20-%20sheet1.pdf"
+                <a href="data/2026/BlockUp_raspored_2026.pdf"
                 style="padding:8px 16px; background:#007bff; color:white; border-radius:6px; text-decoration:none; display: inline-block;">
-                raspored - PDF
+                raspored PDF
                 </a>
             </div>
 
@@ -269,29 +260,24 @@
 
 
     <!-- Partners Section -->
-    <section id="partners" class="partners">
+    <section id="partners" class="partners" aria-labelledby="partners-title">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Partneri projekta</h2>
+            <div class="partner-section-heading">
+                <p class="partner-kicker">BLOCKUP 2026</p>
+                <h2 class="section-title" id="partners-title">Naši <span>partneri</span></h2>
             </div>
-
-            <div class="partners-grid" id="partnersGrid">
-                <!-- Dynamically loaded -->
+            <div class="partner-featured" role="group" aria-labelledby="annual-partner-title">
+                <div class="partner-featured-heading">
+                    <h3 id="annual-partner-title">Godišnji partner BEST-a</h3>
+                </div>
+                <div class="partners-grid annual" id="annualPartners">
+                    <!-- Dynamically loaded -->
+                </div>
             </div>
-
-            <div class="section-header" style="margin-top: 4rem;">
-                <h2 class="section-subtitle">Medijski pokrovitelji</h2>
+            <div class="partner-group-heading">
+                <h3 id="project-partners-title">Partneri projekta</h3>
             </div>
-
-            <div class="partners-grid" id="mediaPartners">
-                <!-- Dynamically loaded -->
-            </div>
-
-            <div class="section-header" style="margin-top: 4rem;">
-                <h2 class="section-subtitle">Godišnji partneri udruge BEST Zagreb</h2>
-            </div>
-
-            <div class="partners-grid annual" id="annualPartners">
+            <div class="partners-grid" id="partnersGrid" role="group" aria-labelledby="project-partners-title">
                 <!-- Dynamically loaded -->
             </div>
         </div>
@@ -303,7 +289,7 @@
         <div class="container">
             <div class="section-header">
                 <h2 class="section-title">Ovogodišnji organizacijski tim</h2>
-                <p class="section-description">Upoznajte tim koji stoji iza Block Up-a 3.0!</p>
+                <p class="section-description">Upoznajte tim koji stoji iza BlockUp-a 2026!</p>
             </div>
 
             <div class="team-grid" id="teamGrid">
@@ -376,7 +362,7 @@
     <footer class="footer">
         <div class="container">
             <p><img src="./img/best_shuriken_white.png" alt="Best Zagreb" class="contact-logo">
-                | 2025 BEST Zagreb | Made by 💖 IT WG</p>
+                | 2026 BEST Zagreb | Made by 💖 IT WG</p>
         </div>
     </footer>
 
