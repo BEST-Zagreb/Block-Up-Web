@@ -815,7 +815,7 @@ a {
     margin: 0;
 }
 
-/* Partners: one featured annual partner, followed by four project partners. */
+/* Partners: one featured annual partner, followed by five project partners. */
 .partners {
     position: relative;
     padding: 5rem 0;
@@ -900,7 +900,7 @@ a {
 
 .partners-grid {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 1.25rem;
 }
 

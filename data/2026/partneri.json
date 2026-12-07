@@ -26,6 +26,11 @@
       "naziv": "Crumbs",
       "imgUrl": "img/partners/2026/crumbs.png",
       "scale": 0.75
+    },
+    {
+      "naziv": "BIRD Incubator",
+      "imgUrl": "img/partners/2026/bird-incubator.svg",
+      "scale": 0.75
     }
   ]
 }
