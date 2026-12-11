@@ -1,7 +1,7 @@
 // Current edition data
 const EDITION_DATA_PATH = 'data/2026';
-// Enable when the team photos are available.
-const SHOW_TEAM_PHOTOS = false;
+// Current team photos are available in web-optimized format.
+const SHOW_TEAM_PHOTOS = true;
 document.addEventListener('DOMContentLoaded', () => {
     loadSchedule();
     loadPartners();
@@ -140,7 +140,7 @@ async function loadTeam() {
                 card.innerHTML = `
                     <div class="team-avatar" ${SHOW_TEAM_PHOTOS ? '' : 'hidden'}>
                         ${hasImage
-                            ? `<img src="${member.imgUrl.startsWith('./') ? member.imgUrl.substring(1) : member.imgUrl}" alt="${member.ime}" class="team-img">`
+                            ? `<img src="${member.imgUrl.startsWith('./') ? member.imgUrl.substring(1) : member.imgUrl}" alt="${member.ime}" class="team-img" width="180" height="180" loading="lazy" decoding="async">`
                             : `<div class="team-placeholder">${initials}</div>`
                         }
                     </div>

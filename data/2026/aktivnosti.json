@@ -49,6 +49,33 @@
     "datum": "17.12.2026.",
     "dan": "Četvrtak",
     "lokacija": "Bird Inkubator",
+    "tvrtka": "",
+    "vrijeme": "16:00 - 16:45",
+    "tema": "Blockchain i UI - perspektiva projekta I.Trust.Original",
+    "predavaci": [
+      {
+        "ime": "Vita Jozić",
+        "imgUrl": ""
+      },
+      {
+        "ime": "Hrvoje Stančić",
+        "imgUrl": ""
+      }
+    ]
+  },
+  {
+    "datum": "17.12.2026.",
+    "dan": "Četvrtak",
+    "lokacija": "Bird Inkubator",
+    "tvrtka": "",
+    "vrijeme": "16:45 - 17:30",
+    "tema": "Pauza",
+    "predavaci": []
+  },
+  {
+    "datum": "17.12.2026.",
+    "dan": "Četvrtak",
+    "lokacija": "Bird Inkubator",
     "vrijeme": "17:30 - 19:00",
     "tema": "Inscription Technology and AI in Blockchain",
     "tvrtka": "",
